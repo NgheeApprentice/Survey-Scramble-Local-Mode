@@ -296,10 +296,26 @@
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
       "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
       "SUBSCRIBE":"Subscribe",
       "LIKE":"Like",
       "COMMENT":"Comment",
-      "SHARE":"Share"
+      "SHARE":"Share",
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "Choose the next player's goal!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\nGuess an item MORE popular than %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\nGuess an item LESS popular than %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "MORE popular, %d points if %s fails",
+      "BETTER_OR_WORSE_GOAL_WORSE": "LESS popular, %d points if %s fails",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\nIs %s MORE or LESS popular than %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "Play another round?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "YES",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NO",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "fr": {
       "SELECT": "Sélectionner",
@@ -596,7 +612,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "Choisissez l’objectif du prochain joueur !",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\nDevinez une réponse PLUS courante que %s !",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\nDevinez une réponse MOINS courante que %s !",
+      "BETTER_OR_WORSE_GOAL_BETTER": "PLUS courante, %d points si %s échoue",
+      "BETTER_OR_WORSE_GOAL_WORSE": "MOINS courante, %d points si %s échoue",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\nEst-ce que %s est une réponse PLUS ou MOINS courante que %s ?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "Rejouer ?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "OUI",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NON",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "it": {
       "SELECT": "Seleziona",
@@ -893,7 +926,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "Scegli l'obiettivo del prossimo giocatore!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\nIndovina un oggetto PIÙ popolare di %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\nIndovina un oggetto MENO popolare di %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "PIÙ popolare, %d punti se %s sbaglia",
+      "BETTER_OR_WORSE_GOAL_WORSE": "MENO popolare, %d punti se %s sbaglia",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\n %s è PIÙ o MENO popolare di %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "Vuoi fare un altro round?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "SÌ",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NO",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "de": {
       "SELECT": "Auswählen",
@@ -1190,7 +1240,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "Wähle das Ziel für den nächsten Spieler aus!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\nErrate etwas, das BELIEBTER ist als %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\nErrate etwas, das UNBELIEBTER ist als %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "BELIEBTER, %d Punkte, falls %s scheitert",
+      "BETTER_OR_WORSE_GOAL_WORSE": "UNBELIEBTER, %d Punkte, falls %s scheitert",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\nIst %s BELIEBTER oder UNBELIEBTER als %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "Noch eine Runde?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "JA",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NEIN",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "es": {
       "SELECT": "Seleccionar",
@@ -1487,7 +1554,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "¡Elige el objetivo del siguiente jugador!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\n¡Propón una respuesta MÁS popular que %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\n¡Propón una respuesta MENOS popular que %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "MÁS popular, %d puntos si %s falla",
+      "BETTER_OR_WORSE_GOAL_WORSE": "MENOS popular, %d puntos si %s falla",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\n¿%s es MÁS o MENOS popular que %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "¿Quieres jugar otra ronda?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "SÍ",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NO",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "es-XL": {
       "SELECT": "Seleccionar",
@@ -1784,7 +1868,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "¡Elige el objetivo del siguiente jugador/a!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\n¡Adivina qué es MÁS popular que %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\n¡Adivina qué es MENOS popular que %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "MÁS popular, %d puntos si %s se equivoca.",
+      "BETTER_OR_WORSE_GOAL_WORSE": "MENOS popular, %d puntos si %s se equivoca.",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\n¿Es %s MÁS o MENOS popular que %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "¿Jugar otra ronda?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "SÍ",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NO",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     },
     "priority": 4,
     "id": "103751",
@@ -2083,7 +2184,24 @@
       "LENIENT_CATEGORY_POOL":"Lenient Category Pool",
       "LENIENT_CATEGORY_POOL_DESCRIPTION":"Allows categories not supported by the servers, but supported by local files to be considered for play. Works best with United States English locale.",
       "OLD_LISTS":"Historic List Content",
-      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136."
+      "OLD_LISTS_DESCRIPTION":"When playing on United States English, uses oldest known surviving list content from the demo. Limits total categories to 136.",
+      "TRUE_HORSE_RACE_EXPERIENCE":"True HorseRace Experience",
+      "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION":"Bugs the controller in the beta HorseRace game mode, ignoring all player input; accurate to behaviour on launch.",
+
+      "BETTER_OR_WORSE_INSTRUCTIONS_CHOOSE": "Escolha o objetivo do próximo jogador!",
+      "BETTER_OR_WORSE_CONTROLLER_BETTER_GUESS": "%s\nAdivinhe um item MAIS escolhido que %s!",
+      "BETTER_OR_WORSE_CONTROLLER_WORSE_GUESS": "%s\nAdivinhe um item MENOS escolhido que %s!",
+      "BETTER_OR_WORSE_GOAL_BETTER": "MAIS escolhido. %d pontos se %s errar",
+      "BETTER_OR_WORSE_GOAL_WORSE": "MENOS escolhido. %d pontos se %s errar",
+      "BETTER_OR_WORSE_CONTROLLER_VOTE": "%s\n%s é MAIS ou MENOS popular que %s?",
+      "BETTER_OR_WORSE_CONTINUE_PROMPT": "Jogar outra rodada?",
+      "BETTER_OR_WORSE_CONTINUE_YES": "SIM",
+      "BETTER_OR_WORSE_CONTINUE_NO": "NÃO",
+
+      "ROUND_FORMAT_OPTION_BETTERORWORSEBETA": "BetterOrWorse",
+      "ROUND_FORMAT_DESCRIPTION_BETTERORWORSEBETA": "dares! now with a hilo-inspired final round, and half the ui missing!",
+      "ROUND_FORMAT_OPTION_HORSERACEBETA": "HorseRace",
+      "ROUND_FORMAT_DESCRIPTION_HORSERACEBETA": "no decoys, no portals; only horse"
     }
   }
 }
