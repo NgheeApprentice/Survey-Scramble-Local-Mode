@@ -6,7 +6,8 @@
    "pickerTitle": "The Alphabet",
    "question": "In one letter, what's a letter of the alphabet? (Ranked from first to last)",
    "reframeQuestions": [],
-   "voteTitle": "The Alphabet"
+   "voteTitle": "The Alphabet",
+   "isValid": "false"
   },
   {
    "countrySpecific": false,
@@ -32,10 +33,104 @@
     "Bounce",
     "BetterOrWorse",
     "HorseRace",
+    "BetterOrWorseBeta",
+    "HorseRaceBeta",
     "Pegs",
     "ScrollSearch"
    ],
    "voteTitle": "Books of the Bible"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-002",
+   "pickerTitle": "Bee Movie Words",
+   "question": "What 2+ letter words appear the most in the Bee Movie transcript? (singulars, plurals and possessives are counted together)",
+   "reframeQuestions": [
+   ],
+   "preventedModes": [
+   ],
+   "voteTitle": "Bee Movie Words"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-002-scroll",
+   "pickerTitle": "Bee Movie Words",
+   "question": "What 2+ letter words appear the most in the Bee Movie transcript?",
+   "reframeQuestions": [
+    "What's the word that fills your head when your brain shuts down?",
+    "What would be the most embarassing word to forget during an important conversation?",
+    "Write a corny compliment!",
+    "What's something you shouldn't say during an apology?"
+   ],
+   "preventedModes": [
+    "HighLow","Speed","TicTacToe","Bounce","BetterOrWorse","HorseRace","BetterOrWorseBeta","HorseRaceBeta","Pegs"
+   ],
+   "voteTitle": "Bee Movie Words"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-003",
+   "pickerTitle": "Most Common Survey Scramble Answers",
+   "question": "What one-word answers appear in the most United States lists in The Jackbox Survey Scramble?",
+   "reframeQuestions": [
+    "What's the best thing to come home to after a long day?",
+    "What's something in your life you wish there was less of?",
+    "Pitch a new product that will sweep investors off their feet!",
+    "What's a sophisticated insult you could yell at someone?"
+   ],
+   "preventedModes": [
+   ],
+   "voteTitle": "Survey Scramble Answers"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-004",
+   "pickerTitle": "Most Popular Subreddits",
+   "question": "What subreddits have the most subscribers? (2.25M+, as of 2026)",
+   "reframeQuestions": [
+    "What subreddit do you think you could rack up the most karma on?",
+    "Describe your life in one... subreddit...",
+    "Give yourself a personality diagnosis!",
+    "What's a line you could say to instantly lose someone's respect?"
+   ],
+   "preventedModes": [
+   ],
+   "voteTitle": "Popular Subreddits",
+   "x":true
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-005",
+   "pickerTitle": "Statistically Unwise Passwords",
+   "question": "What are the most common passwords? (Knowledge is Beautiful, What'sMyPass, NordPass; as of 2020)",
+   "reframeQuestions": [
+   ],
+   "preventedModes": [
+   ],
+   "voteTitle": "Common Passwords"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-006",
+   "pickerTitle": "Bare-Minimum Scrabble Plays",
+   "question": "What tournament-legal two-letter Scrabble words have the highest point value? (sorted secondarily by alphabetical order)",
+   "reframeQuestions": [
+   ],
+   "preventedModes": [
+   ],
+   "voteTitle": "2-Letter Scrabble Words"
+  },
+  {
+   "countrySpecific": false,
+   "id": "trivia-007",
+   "pickerTitle": "Steam Tags by Number of Games",
+   "question": "What Steam tags have the most listed games? (as of November 2026)",
+   "reframeQuestions": [
+   ],
+   "preventedModes": [
+    "Bounce"
+   ],
+   "voteTitle": "Steam Tags"
   },
   {
    "countrySpecific": false,

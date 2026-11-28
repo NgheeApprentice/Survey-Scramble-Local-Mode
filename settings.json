@@ -22,7 +22,7 @@
         },
         {
             "title":"MODIFICATIONS",
-            "sources": ["LenientCategoryPool","IgnoreUpToDatePriority","OldLists","TrueHorseRaceExperience"]
+            "sources": ["LenientCategoryPool","IgnoreUpToDatePriority","OldLists","TrueHorseRaceExperience","RemoveBounce"]
         }
     ],
     "items": [
@@ -372,6 +372,14 @@
             "description": "TRUE_HORSE_RACE_EXPERIENCE_DESCRIPTION",
             "isVisible":"locale==\"en\"",
             "isEnabled": "currentContext == \"menu\" OR currentContext == \"lobby\" OR currentContext == \"endableLobby\""
+        },
+        {
+            "title": "REMOVE_BOUNCE",
+            "type": "Toggle",
+            "source": "RemoveBounce",
+            "description": "REMOVE_BOUNCE_DESCRIPTION",
+            "isVisible":"locale==\"en\"",
+            "isEnabled": "currentContext == \"menu\""
         }
     ]
 }
